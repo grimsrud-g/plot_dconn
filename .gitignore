@@ -1,0 +1,28 @@
+# job logs
+logs/
+*.out
+*.err
+
+# local settings
+.claude/
+.ipynb_checkpoints/
+
+# python
+__pycache__/
+*.pyc
+
+# data / results (code-only repos)
+*.npy
+*.npz
+*.mat
+*.nii
+*.nii.gz
+*.csv
+*.tsv
+*.png
+*.jpg
+*.jpeg
+*.pdf
+outputs/
+figures/
+results/
